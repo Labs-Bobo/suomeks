@@ -12,16 +12,16 @@ Finnish courses usually teach *minä olen*. At work you'll hear *mä oon*. Suome
 
 ## Who should use it
 
-Anyone living in Finland, or moving there, who wants to follow what coworkers and cashiers are saying. The app itself can be set to English, Russian, Ukrainian or Arabic.
+Anyone living in Finland, or moving there, who wants to follow what coworkers and cashiers are saying. Menus and buttons can be in English, Russian, Ukrainian or Arabic. Word meanings and grammar notes are in English for now.
 
-It can help with the YKI test as well. The course is planned to end at YKI level 3 (B1), and the written forms are the ones the test uses for reading and writing. Level A1 came first. The [website](https://suomeks.com) says what's in the app today.
+It can help with the YKI test as well. The course is planned to end at YKI level 3 (B1), and the written forms are the ones the test uses for reading and writing. Level A1 came first. The [about page](https://suomeks.com/about) says what's in the app today.
 
 ## Getting the app
 
 iPhone and iPad: [App Store](https://apps.apple.com/us/app/suomeks-finnish-learning/id6840146175)
 <br>Android phones: [Google Play](https://play.google.com/store/apps/details?id=com.suomeks.app)
 
-You can start for free. Suomeks Pro is a subscription with a 7-day free trial, and the app shows the price before you pay.
+You can start for free. Suomeks Pro is a subscription with a 7-day free trial, and prices for Finland and the US are on the [about page](https://suomeks.com/about).
 
 ## Free guides
 
